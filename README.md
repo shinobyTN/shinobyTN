@@ -7,13 +7,15 @@
 </p>
 
 <p align="center">
-  <img src="https://img.shields.io/badge/Java-ED8B00?style=for-the-badge&logo=openjdk&logoColor=white" />
-  <img src="https://img.shields.io/badge/C%23-512BD4?style=for-the-badge&logo=dotnet&logoColor=white" />
-  <img src="https://img.shields.io/badge/Python-3776AB?style=for-the-badge&logo=python&logoColor=white" />
-  <img src="https://img.shields.io/badge/C-A8B9CC?style=for-the-badge&logo=c&logoColor=black" />
-  <img src="https://img.shields.io/badge/SQL-4479A1?style=for-the-badge&logo=mysql&logoColor=white" />
+  <img src="https://skillicons.dev/icons?i=java,python,c,bash,linux,git,github,html,css,js,vscode" alt="Technologies et outils" />
 </p>
 
+- **Programmation :** Java, Python, C, Bash.
+- **Développement web :** HTML, CSS, JavaScript.
+- **Conception logicielle :** POO, UML, interfaces et classes abstraites.
+- **Systèmes et réseaux :** Linux, configuration réseau et analyse de trafic.
+- **Bases de données :** SQL, Oracle.
+- **Outils :** Git, GitHub, Visual Studio Code, Vim, Nano.
 ---
 
 ## 👨‍💻 À propos de moi
@@ -129,11 +131,13 @@ Projet portant sur le chiffrement et la protection des données.
 
 ---
 
-## 📊 Statistiques GitHub
+<p align="center">
+  <img height="165" src="https://github-readme-stats.vercel.app/api?username=shinobyTN&show_icons=true&theme=github_dark&hide_border=true&rank_icon=github&cache_seconds=86400" alt="Statistiques GitHub" />
+  <img height="165" src="https://github-readme-stats.vercel.app/api/top-langs/?username=shinobyTN&layout=compact&theme=github_dark&hide_border=true&cache_seconds=86400" alt="Langages utilisés" />
+</p>
 
 <p align="center">
-  <img height="165" src="https://github-readme-stats.vercel.app/api?username=shinobyTN&show_icons=true&theme=github_dark&hide_border=true&rank_icon=github" alt="Statistiques GitHub" />
-  <img height="165" src="https://github-readme-stats.vercel.app/api/top-langs/?username=shinobyTN&layout=compact&theme=github_dark&hide_border=true" alt="Langages les plus utilisés" />
+  <img src="https://github-readme-activity-graph.vercel.app/graph?username=shinobyTN&theme=github-compact&hide_border=true&area=true" alt="Activité GitHub" />
 </p>
 
 ---
