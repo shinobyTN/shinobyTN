@@ -1,156 +1,157 @@
+
 # 👋 Salut, moi c'est Shinoby !
 
 <p align="center">
-  <strong>Étudiant en BUT Informatique — IUT Robert Schuman</strong><br>
-  Université de Strasbourg · À la recherche de mon premier stage en informatique
+  <strong>Étudiant en BUT 2 Informatique — IUT Robert Schuman</strong><br>
+  Université de Strasbourg · À la recherche d'un stage en développement informatique
 </p>
 
 <p align="center">
-  <img src="https://readme-typing-svg.demolab.com?font=JetBrains+Mono&size=15&pause=1000&color=58A6FF&center=true&vCenter=true&width=500&lines=D%C3%A9veloppement+logiciel;Programmation+orient%C3%A9e+objet+%28Java%29;Syst%C3%A8mes+%26+Linux;Curieux%2C+motiv%C3%A9+et+toujours+en+apprentissage" alt="Présentation animée" />
+  <img src="https://img.shields.io/badge/Java-ED8B00?style=for-the-badge&logo=openjdk&logoColor=white" />
+  <img src="https://img.shields.io/badge/C%23-512BD4?style=for-the-badge&logo=dotnet&logoColor=white" />
+  <img src="https://img.shields.io/badge/Python-3776AB?style=for-the-badge&logo=python&logoColor=white" />
+  <img src="https://img.shields.io/badge/C-A8B9CC?style=for-the-badge&logo=c&logoColor=black" />
+  <img src="https://img.shields.io/badge/SQL-4479A1?style=for-the-badge&logo=mysql&logoColor=white" />
 </p>
 
 ---
 
 ## 👨‍💻 À propos de moi
 
-Je suis étudiant en **deuxième année de BUT Informatique à l'IUT Robert Schuman**, au sein de l'Université de Strasbourg.
+Je suis étudiant en deuxième année de **BUT Informatique à l'IUT Robert Schuman**, au sein de l'Université de Strasbourg.
 
-Au cours de ma formation, je développe mes compétences en programmation, en conception logicielle, en bases de données et en systèmes informatiques. J'aime comprendre comment les choses fonctionnent, résoudre des problèmes et concrétiser mes idées à travers des projets.
+Passionné par le développement informatique, j'aime apprendre de nouvelles technologies, résoudre des problèmes et réaliser des projets concrets.
 
-Je suis actuellement à la recherche de mon **premier stage en informatique**, afin de mettre en pratique mes connaissances, de découvrir le monde professionnel et de continuer à progresser au contact d'une équipe.
+Au cours de ma formation, j'ai développé des compétences dans plusieurs domaines :
 
-### 🔎 Mes centres d'intérêt techniques
+- **Programmation :** Java, Python, C, C# et JavaScript.
+- **Développement web :** HTML, CSS, JavaScript et PHP.
+- **Programmation orientée objet :** classes, interfaces, héritage et UML.
+- **Bases de données :** SQL et Oracle.
+- **Systèmes :** Linux, Windows et Shell.
+- **Réseaux :** configuration réseau et services informatiques.
 
-- **Développement logiciel :** programmation en Java, Python et C.
-- **Programmation orientée objet (POO) :** classes, interfaces, héritage, polymorphisme et conception UML.
-- **Développement web :** intérêt pour le front-end et le back-end.
-- **Systèmes :** environnement Linux, ligne de commande et scripting Bash.
-- **Réseaux :** adressage IP, VLAN, DHCP, DNS et routage.
-- **Bases de données :** modélisation et requêtes SQL.
-- **Cybersécurité :** chiffrement, anonymat et protection des données.
+Je suis actuellement à la recherche d'un **stage en développement informatique**, et reste ouvert à différentes missions et technologies, notamment C#/.NET.
 
 ---
 
-## 🛠️ Technologies et outils
+## 🛠️ Compétences informatiques
 
-<p align="center">
-  <img src="https://skillicons.dev/icons?i=java,python,c,bash,linux,git,github,html,css,js,vscode" alt="Technologies et outils" />
+### Langages de programmation
+
+<p>
+  <img src="https://skillicons.dev/icons?i=java,python,c,cs,js,php,bash" />
 </p>
 
-- **Programmation :** Java, Python, C, Bash.
-- **Développement web :** HTML, CSS, JavaScript.
-- **Conception logicielle :** programmation orientée objet, UML, interfaces et classes abstraites.
-- **Systèmes et réseaux :** Linux, ligne de commande, configuration réseau et analyse de trafic.
-- **Bases de données :** SQL et modélisation relationnelle.
-- **Outils :** Git, GitHub et Visual Studio Code.
+### Développement web
 
-*Mes connaissances et mon niveau de maîtrise varient selon les technologies et les projets.*
+<p>
+  <img src="https://skillicons.dev/icons?i=html,css,js" />
+</p>
+
+### Outils et environnements
+
+<p>
+  <img src="https://skillicons.dev/icons?i=git,github,vscode,linux,windows" />
+</p>
+
+- **Bases de données :** SQL, Oracle
+- **Systèmes :** Linux, Windows
+- **Outils :** Git, GitHub, VS Code, Vim, Nano
+- **Méthodes :** algorithmique, débogage, résolution de problèmes
+- **Conception :** programmation orientée objet, UML
 
 ---
 
-## 🚀 Mes projets
+## 🚀 Mes projets informatiques
 
 ### ♠️ Jeu de cartes — Inspiration Inscryption
+**Java · Programmation orientée objet · UML**
 
-**Technologies :** Java, programmation orientée objet, UML.
-
-Développement d'un jeu de cartes inspiré d'Inscryption dans le cadre de projets de programmation.
-
-- Modélisation des cartes et de leurs propriétés.
-- Utilisation de classes, d'interfaces et de classes abstraites.
+Développement d'un jeu de cartes inspiré d'Inscryption.
+- Conception des cartes et de leurs propriétés.
+- Utilisation de classes, interfaces et classes abstraites.
 - Gestion des tours de jeu et des effets des cartes.
-- Mise en pratique des principes de la programmation orientée objet.
 
 ### 🤠 Western Story — Simulation narrative
+**Java · Programmation orientée objet**
 
-**Technologies :** Java, programmation orientée objet.
+Développement d'une simulation narrative dans un univers western.
+- Création et gestion de personnages.
+- Gestion d'événements aléatoires et de combats.
+- Organisation du programme avec des classes et des interfaces.
 
-Développement d'un moteur de simulation textuelle dans un univers western.
+### 💻 Dashboard — Application de consultation de données
+**C# · WinForms · Base de données**
 
-- Création de personnages et gestion de leurs caractéristiques.
-- Mise en place d'événements aléatoires et de mécanismes de combat.
-- Organisation du code à l'aide de classes et d'interfaces.
-- Travail sur la structure du programme et la réutilisabilité du code.
+Réalisation d'une application avec interface graphique permettant de consulter des données provenant d'une base de données.
 
-### 🔐 Projet CNED — Chiffrement de données
+### 🚢 Bataille navale
+**Assembleur**
 
-**Thème :** cryptographie et protection des données.
+Développement d'un jeu de bataille navale mettant en pratique la logique de jeu et la gestion de la mémoire.
 
-Réalisation d'un projet dans le cadre du CNED portant sur le chiffrement.
+### 🌐 Configuration réseau
+**Raspberry Pi · Linux · Réseaux**
 
-- Mise en pratique de notions liées au chiffrement des données.
-- Découverte des mécanismes permettant de protéger des informations.
-- Application des notions étudiées dans le cadre d'un projet informatique.
+Travaux pratiques autour de la configuration et de la mise en place de services réseau.
+- Configuration d'équipements réseau.
+- Mise en place de services DHCP et DNS.
+- Utilisation de Raspberry Pi et d'outils d'analyse réseau.
 
-### 🖧 Travaux pratiques — Systèmes et réseaux
+### 🔐 Projet CNED — Chiffrement
+**Cryptographie · Sécurité informatique**
 
-**Technologies :** Linux, Juniper, DHCP, DNS, Wireshark.
+Projet portant sur le chiffrement et la protection des données.
 
-Travaux pratiques visant à comprendre le fonctionnement des réseaux informatiques et des services associés.
-
-- Configuration et découverte des VLAN et du routage.
-- Mise en place de services DHCP et DNS avec `dnsmasq` sur Raspberry Pi.
-- Observation et analyse de trafic réseau avec Wireshark.
-- Découverte de la configuration et du diagnostic d'environnements réseau.
-
-### 🔎 Cybersécurité — Dark Web et anonymat
-
-**Thèmes :** cybersécurité, anonymat et protection des données.
-
-Réalisation d'un travail de recherche sur le fonctionnement du Dark Web et les mécanismes d'anonymat sur Internet.
-
-- Étude des technologies et des principes liés à l'anonymat.
-- Analyse des risques, des menaces et des enjeux de cybersécurité.
-- Sensibilisation aux pratiques de protection des données et de la vie privée.
+[Consulter le projet sur GitHub](https://github.com/shinobyTN/projet-cned-crypto)
 
 ---
 
-## 🎯 Ce que je souhaite développer
+## 🎯 Mes objectifs
 
 - Approfondir mes compétences en développement logiciel.
-- **Développement front-end :** apprendre à créer des interfaces web modernes, interactives et ergonomiques.
-- **Développement back-end :** progresser dans la logique métier, la création d'API et la gestion des bases de données.
-- **Développement full-stack :** apprendre à concevoir des applications web complètes, du front-end au back-end.
-- Approfondir mes connaissances en programmation orientée objet et en conception logicielle.
-- Progresser en systèmes, réseaux et cybersécurité.
-- Participer à des projets concrets et apprendre au sein d'une équipe.
+- Progresser en développement front-end et back-end.
+- Découvrir et approfondir les technologies C#/.NET.
+- Améliorer mes compétences en conception et architecture logicielle.
+- Développer des applications complètes et fonctionnelles.
+- Participer à des projets concrets au sein d'une équipe informatique.
 
 ---
 
 ## 💡 Mes qualités
 
-- 🚀 **Motivation :** envie d'apprendre et de progresser.
-- 🔎 **Curiosité :** intérêt pour les nouvelles technologies et le fonctionnement des systèmes.
-- 🤝 **Esprit d'équipe :** capacité à collaborer et à m'intégrer dans un groupe.
-- 💬 **Bon relationnel :** facilité à échanger et à travailler avec les autres.
-- 🧩 **Persévérance :** volonté de comprendre les problèmes et de trouver des solutions.
+- 🚀 Motivation et envie d'apprendre.
+- 🔎 Curiosité et ouverture d'esprit.
+- 🤝 Esprit d'équipe et bonne intégration.
+- 💬 Écoute et communication.
+- 🧩 Persévérance et résolution de problèmes.
 
 ---
 
-## 📊 Mon activité sur GitHub
+## 📊 Statistiques GitHub
 
 <p align="center">
-  <img height="165" src="https://github-readme-stats.vercel.app/api?username=shinobyTN&show_icons=true&theme=github_dark&hide_border=true&rank_icon=github&cache_seconds=86400" alt="Statistiques GitHub" />
-  <img height="165" src="https://github-readme-stats.vercel.app/api/top-langs/?username=shinobyTN&layout=compact&theme=github_dark&hide_border=true&cache_seconds=86400" alt="Langages utilisés" />
-</p>
-
-<p align="center">
-  <img src="https://github-readme-activity-graph.vercel.app/graph?username=shinobyTN&theme=github-compact&hide_border=true&area=true" alt="Activité GitHub" />
+  <img height="165" src="https://github-readme-stats.vercel.app/api?username=shinobyTN&show_icons=true&theme=github_dark&hide_border=true&rank_icon=github" alt="Statistiques GitHub" />
+  <img height="165" src="https://github-readme-stats.vercel.app/api/top-langs/?username=shinobyTN&layout=compact&theme=github_dark&hide_border=true" alt="Langages les plus utilisés" />
 </p>
 
 ---
 
-## 📫 Me retrouver
+## 📫 Me contacter
 
-<p align="left">
+<p>
   <a href="https://github.com/shinobyTN">
-    <img src="https://img.shields.io/badge/GitHub-shinobyTN-181717?style=flat&logo=github" alt="GitHub" />
+    <img src="https://img.shields.io/badge/GitHub-shinobyTN-181717?style=for-the-badge&logo=github" />
+  </a>
+  <a href="mailto:aminebouzaiene2006@gmail.com">
+    <img src="https://img.shields.io/badge/Email-Me%20contacter-EA4335?style=for-the-badge&logo=gmail&logoColor=white" />
   </a>
 </p>
 
 📍 Strasbourg, France
 
-💼 **À la recherche d'un premier stage en informatique.**
+💼 **À la recherche d'un stage en développement informatique.**
 
 ---
 
