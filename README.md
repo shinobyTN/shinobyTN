@@ -9,7 +9,6 @@
 <p align="center">
   <img src="https://readme-typing-svg.demolab.com?font=JetBrains+Mono&size=15&pause=1000&color=58A6FF&center=true&vCenter=true&width=550&lines=D%C3%A9veloppement+informatique;Programmation+orient%C3%A9e+objet+%28Java%29;D%C3%A9veloppement+C%23+%2F+.NET;D%C3%A9veloppement+Web+%26+SQL;Syst%C3%A8mes+%26+R%C3%A9seaux;Curieux%2C+motiv%C3%A9+et+toujours+en+apprentissage" alt="Présentation animée" />
 </p>
----
 
 ## 👨‍💻 À propos de moi
 
