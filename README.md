@@ -11,13 +11,7 @@ Je cherche un **stage en développement informatique** — ouvert à différente
 ### Langages
 
 <p>
-  <img src="https://skillicons.dev/icons?i=java,python,c,cs,js,php,bash" />
-</p>
-
-### Web
-
-<p>
-  <img src="https://skillicons.dev/icons?i=html,css,js" />
+  <img src="https://skillicons.dev/icons?i=java,python,c,cs,js,php,bash,css,html" />
 </p>
 
 ### Outils & environnements
