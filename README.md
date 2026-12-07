@@ -71,7 +71,6 @@ Mise en place de services réseau (DHCP, DNS), configuration d'équipements, uti
 `Cryptographie` · Sécurité
 
 Projet autour du chiffrement et de la protection des données.
-→ [Voir sur GitHub](https://github.com/shinobyTN/projet-cned-crypto)
 
 ---
 
