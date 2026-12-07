@@ -6,12 +6,6 @@ Je cherche un **stage en développement informatique** — ouvert à différente
 
 ---
 
-## Quelques mots
-
-Je code depuis ma première année de BUT et j'aime autant bidouiller un projet perso que bosser en équipe sur un truc concret. Ce qui me plaît : comprendre comment les choses marchent, résoudre des problèmes, et voir un projet prendre forme petit à petit.
-
----
-
 ## Ce que je sais faire
 
 ### Langages
