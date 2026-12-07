@@ -32,10 +32,11 @@ Je code depuis ma première année de BUT et j'aime autant bidouiller un projet 
   <img src="https://skillicons.dev/icons?i=git,github,vscode,linux,windows" />
 </p>
 
-- **BDD :** SQL, Oracle
+- **BDD :** SQL, Oracle, PostgreSQL, MongoDB
 - **Systèmes :** Linux, Windows
 - **Conception :** POO, UML
-- **Outils :** Git, GitHub, VS Code, Vim
+- **Modèle d'architecture :** MVC, MVP, MVVM
+- **Outils :** Git, GitHub, VS Code, NeoVim
 
 ---
 
