@@ -1,130 +1,89 @@
+# Salut, moi c'est Shinoby
 
-# 👋 Salut, moi c'est Shinoby !
+Étudiant en **BUT 2 Informatique** à l'IUT Robert Schuman (Université de Strasbourg).
 
-<p align="center">
-  <strong>Étudiant en BUT 2 Informatique — IUT Robert Schuman</strong><br>
-  Université de Strasbourg · À la recherche d'un stage en développement informatique
-</p>
-
-<p align="center">
-  <img src="https://readme-typing-svg.demolab.com?font=JetBrains+Mono&size=15&pause=1000&color=58A6FF&center=true&vCenter=true&width=550&lines=D%C3%A9veloppement+informatique;Programmation+orient%C3%A9e+objet+%28Java%29;D%C3%A9veloppement+C%23+%2F+.NET;D%C3%A9veloppement+Web+%26+SQL;Syst%C3%A8mes+%26+R%C3%A9seaux;Curieux%2C+motiv%C3%A9+et+toujours+en+apprentissage" alt="Présentation animée" />
-</p>
-
-## 👨‍💻 À propos de moi
-
-Je suis étudiant en deuxième année de **BUT Informatique à l'IUT Robert Schuman**, au sein de l'Université de Strasbourg.
-
-Passionné par le développement informatique, j'aime apprendre de nouvelles technologies, résoudre des problèmes et réaliser des projets concrets.
-
-Au cours de ma formation, j'ai développé des compétences dans plusieurs domaines :
-
-- **Programmation :** Java, Python, C, C# et JavaScript.
-- **Développement web :** HTML, CSS, JavaScript et PHP.
-- **Programmation orientée objet :** classes, interfaces, héritage et UML.
-- **Bases de données :** SQL et Oracle.
-- **Systèmes :** Linux, Windows et Shell.
-- **Réseaux :** configuration réseau et services informatiques.
-
-Je suis actuellement à la recherche d'un **stage en développement informatique**, et reste ouvert à différentes missions et technologies, notamment C#/.NET.
+Je cherche un **stage en développement informatique** — ouvert à différentes missions, avec un intérêt particulier pour C#/.NET.
 
 ---
 
-## 🛠️ Compétences informatiques
+## Quelques mots
 
-### Langages de programmation
+Je code depuis ma première année de BUT et j'aime autant bidouiller un projet perso que bosser en équipe sur un truc concret. Ce qui me plaît : comprendre comment les choses marchent, résoudre des problèmes, et voir un projet prendre forme petit à petit.
+
+---
+
+## Ce que je sais faire
+
+### Langages
 
 <p>
   <img src="https://skillicons.dev/icons?i=java,python,c,cs,js,php,bash" />
 </p>
 
-### Développement web
+### Web
 
 <p>
   <img src="https://skillicons.dev/icons?i=html,css,js" />
 </p>
 
-### Outils et environnements
+### Outils & environnements
 
 <p>
   <img src="https://skillicons.dev/icons?i=git,github,vscode,linux,windows" />
 </p>
 
-- **Bases de données :** SQL, Oracle
+- **BDD :** SQL, Oracle
 - **Systèmes :** Linux, Windows
-- **Outils :** Git, GitHub, VS Code, Vim, Nano
-- **Méthodes :** algorithmique, débogage, résolution de problèmes
-- **Conception :** programmation orientée objet, UML
+- **Conception :** POO, UML
+- **Outils :** Git, GitHub, VS Code, Vim
 
 ---
 
-## 🚀 Mes projets informatiques
+## Projets
 
 ### ♠️ Jeu de cartes — Inspiration Inscryption
-**Java · Programmation orientée objet · UML**
+`Java` · POO · UML
 
-Développement d'un jeu de cartes inspiré d'Inscryption.
-- Conception des cartes et de leurs propriétés.
-- Utilisation de classes, interfaces et classes abstraites.
-- Gestion des tours de jeu et des effets des cartes.
+Un jeu de cartes inspiré d'Inscryption : conception des cartes et de leurs propriétés, gestion des tours et des effets, le tout structuré avec des classes, interfaces et classes abstraites.
 
-### 🤠 Western Story — Simulation narrative
-**Java · Programmation orientée objet**
+### 🤠 Western Story
+`Java` · POO
 
-Développement d'une simulation narrative dans un univers western.
-- Création et gestion de personnages.
-- Gestion d'événements aléatoires et de combats.
-- Organisation du programme avec des classes et des interfaces.
+Une simulation narrative dans un univers western. Création de personnages, événements aléatoires, combats — organisé avec des classes et des interfaces.
 
-### 💻 Dashboard — Application de consultation de données
-**C# · WinForms · Base de données**
+### 💻 Dashboard
+`C#` · WinForms · BDD
 
-Réalisation d'une application avec interface graphique permettant de consulter des données provenant d'une base de données.
+Une appli avec interface graphique pour consulter des données depuis une base de données.
 
 ### 🚢 Bataille navale
-**Assembleur**
+`Assembleur`
 
-Développement d'un jeu de bataille navale mettant en pratique la logique de jeu et la gestion de la mémoire.
+Un jeu de bataille navale en assembleur — logique de jeu et gestion mémoire.
 
 ### 🌐 Configuration réseau
-**Raspberry Pi · Linux · Réseaux**
+`Raspberry Pi` · Linux · Réseaux
 
-Travaux pratiques autour de la configuration et de la mise en place de services réseau.
-- Configuration d'équipements réseau.
-- Mise en place de services DHCP et DNS.
-- Utilisation de Raspberry Pi et d'outils d'analyse réseau.
+Mise en place de services réseau (DHCP, DNS), configuration d'équipements, utilisation de Raspberry Pi et d'outils d'analyse.
 
-### 🔐 Projet CNED — Chiffrement
-**Cryptographie · Sécurité informatique**
+### 🔐 Chiffrement — Projet CNED
+`Cryptographie` · Sécurité
 
-Projet portant sur le chiffrement et la protection des données.
-
-[Consulter le projet sur GitHub](https://github.com/shinobyTN/projet-cned-crypto)
+Projet autour du chiffrement et de la protection des données.
+→ [Voir sur GitHub](https://github.com/shinobyTN/projet-cned-crypto)
 
 ---
 
-## 🎯 Mes objectifs
+## Ce que je vise
 
-- Approfondir mes compétences en développement logiciel.
-- Progresser en développement front-end et back-end.
-- Découvrir et approfondir les technologies C#/.NET.
-- Améliorer mes compétences en conception et architecture logicielle.
-- Développer des applications complètes et fonctionnelles.
-- Participer à des projets concrets au sein d'une équipe informatique.
+- Progresser en dev logiciel, aussi bien front que back
+- Creuser C#/.NET
+- M'améliorer en conception et architecture
+- Bosser sur des vrais projets en équipe
 
 ---
 
-## 💡 Mes qualités
-
-- 🚀 Motivation et envie d'apprendre.
-- 🔎 Curiosité et ouverture d'esprit.
-- 🤝 Esprit d'équipe et bonne intégration.
-- 💬 Écoute et communication.
-- 🧩 Persévérance et résolution de problèmes.
-
----
-
-
-## 📫 Me contacter
+## Me contacter
 
 <p>
   <a href="https://github.com/shinobyTN">
@@ -136,11 +95,3 @@ Projet portant sur le chiffrement et la protection des données.
 </p>
 
 📍 Strasbourg, France
-
-💼 **À la recherche d'un stage en développement informatique.**
-
----
-
-<p align="center">
-  <i>Curieux, motivé et toujours prêt à apprendre.</i>
-</p>
