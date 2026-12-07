@@ -4,7 +4,6 @@
 
 Je cherche un **stage en développement informatique** — ouvert à différentes missions, avec un intérêt particulier pour C#/.NET.
 
----
 
 ## Ce que je sais faire
 
