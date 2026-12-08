@@ -4,7 +4,6 @@
 
 Je cherche un **stage en développement informatique** — ouvert à différentes missions, avec un intérêt particulier pour C#/.NET.
 
-
 ## Ce que je sais faire
 
 ### Langages
@@ -24,8 +23,6 @@ Je cherche un **stage en développement informatique** — ouvert à différente
 - **Conception :** POO, UML
 - **Modèle d'architecture :** MVC, MVP, MVVM
 - **Outils :** Git, GitHub, VS Code, NeoVim
-
----
 
 ## Projets
 
@@ -58,8 +55,6 @@ Mise en place de services réseau (DHCP, DNS), configuration d'équipements, uti
 `Cryptographie` · Sécurité
 
 Projet autour du chiffrement et de la protection des données.
-
----
 
 ## Ce que je vise
 
